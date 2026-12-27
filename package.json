@@ -1,17 +1,15 @@
 {
-  "name": "interest-rate-calculator-final-project",
+  "name": "interest-rate-calculator",
   "version": "1.0.0",
   "private": true,
-  "description": "Interest Rate Calculator with Jasmine tests and Webpack production build",
+  "description": "A simple interest calculator with numeric validation, Jasmine tests and a Webpack production build.",
   "scripts": {
     "test": "jasmine",
-    "build": "webpack --mode production",
-    "dev": "webpack --mode development --watch"
+    "build": "webpack"
   },
   "devDependencies": {
-    "jasmine": "^5.6.0",
-    "webpack": "^5.98.0",
-    "webpack-cli": "^6.0.1",
-    "copy-webpack-plugin": "^13.0.0"
+    "jasmine": "5.6.0",
+    "webpack": "5.98.0",
+    "webpack-cli": "6.0.1"
   }
 }

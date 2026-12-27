@@ -1,0 +1,14 @@
+$ npx webpack
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+asset favicon.ico 4.19 KiB [emitted]
+asset index.html 2.33 KiB [emitted]
+asset main.js 2.01 KiB [emitted] [minimized] (name: main)
+asset style.css 1.95 KiB [emitted]
+./script.js 3.47 KiB [built] [code generated]
+webpack 5.98.0 compiled successfully in 825 ms
+
+$ ls dist
+favicon.ico
+index.html
+main.js
+style.css

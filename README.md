@@ -1,40 +1,32 @@
-# Interest Rate Calculator – Final Project
+# Interest Rate Calculator
 
-## Requirements
-Node.js 18+ and npm, with internet access for initial package installation.
+A standalone implementation of the IBM Intermediate Web Development final-project rubric. The original starter files were not accessible, so this project was built independently from the supplied assessment criteria. It uses **simple interest** and supports both interest/repayment amounts and a reverse annual rate calculation.
 
-## Run the application
-Open `index.html` in a browser. Enter principal, annual interest rate, and time (years), then select **Calculate Interest**.
+## Run the source
+Install Node.js (20 or newer recommended), then:
 
-## Task 3: Jasmine initialized with 0 specs
-Before running the two-spec test suite, temporarily rename `spec/calculatorSpec.js` to `spec/calculatorSpec.disabled` and run:
-
-```bash
-npm install
-npx jasmine
+```sh
+npm ci
 ```
 
-Save the real terminal output for Task 3, then rename the file back to `spec/calculatorSpec.js`.
+Open `index.html` in a modern browser. Enter principal, annual rate and duration in years; for example, 10000, 5 and 2 should produce 1000.00 interest and 11000.00 total. Switch the calculation selector to solve for an annual rate from total repayment.
 
-## Task 4: Jasmine with 2 passing specs
-```bash
+## Tests and production build
+
+```sh
 npx jasmine
-```
-Save the real terminal output showing `2 specs, 0 failures`.
-
-## Task 5: Webpack build
-```bash
 npx webpack
 ```
-Save the real terminal output showing `compiled successfully`. The deployable site is in `dist/`.
 
-## Tasks 1 and 2: GitHub URLs
-Create a new GitHub repository, commit the project source, and submit the **actual URLs** for:
+The two Jasmine specs cover the calculation using numbers and numeric strings, reverse rate calculations and invalid inputs. The generated `dist` folder contains `index.html`, `main.js`, `style.css` and `favicon.ico`. Open `dist/index.html` to use the bundled application.
 
-- `https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/index.html`
-- `https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/js/script.js`
+## Assignment submission
 
-These are examples; replace placeholders with the real repository details. Do not submit placeholder URLs.
+1. Create a new GitHub repository under your own account and upload the extracted project files (not the ZIP itself and not node_modules). Make it readable by your course evaluator.
+2. Question 1: Open the root `index.html` in GitHub and copy its file URL.
+3. Question 2: Open the root `script.js` in GitHub and copy its file URL.
+4. Questions 3–5: Use the corresponding command logs in the `evidence` folder if they are present and valid. Run the commands yourself to reproduce them if required by the course.
 
-## Important
-The archive includes complete source, tests, and configuration. Terminal evidence must be captured by actually running the commands on a machine where npm dependencies can be installed. No successful test or build run is claimed unless verified.
+To reproduce the initial no-spec run after cloning, temporarily move `spec/calculator.spec.js` outside the spec directory, run `npx jasmine` and restore the file. A no-spec run is expected to report an incomplete status rather than a successful test suite. Then rerun `npx jasmine` and `npx webpack`.
+
+Do not submit placeholder links or invented logs. The exact starter code and original test cases were unavailable; verify this standalone implementation against the detailed lab before submitting.
