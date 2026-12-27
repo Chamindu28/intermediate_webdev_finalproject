@@ -4,7 +4,7 @@ const { Compilation, sources } = require('webpack');
 
 module.exports = {
   mode: 'production',
-  entry: './script.js',
+  entry: './src/script.js',
   output: {
     filename: 'main.js',
     path: path.resolve(__dirname, 'dist'),
@@ -17,7 +17,7 @@ module.exports = {
           { name: 'StaticAssets', stage: Compilation.PROCESS_ASSETS_STAGE_ADDITIONAL },
           () => {
             for (const filename of ['index.html', 'style.css', 'favicon.ico']) {
-              let content = fs.readFileSync(path.join(__dirname, filename));
+              let content = fs.readFileSync(path.join(__dirname, 'src', filename));
               if (filename === 'index.html') {
                 content = content.toString('utf8').replace('./script.js', './main.js');
               }

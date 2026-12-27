@@ -4,8 +4,8 @@ asset favicon.ico 4.19 KiB [emitted]
 asset index.html 2.33 KiB [emitted]
 asset main.js 2.01 KiB [emitted] [minimized] (name: main)
 asset style.css 1.95 KiB [emitted]
-./script.js 3.47 KiB [built] [code generated]
-webpack 5.98.0 compiled successfully in 825 ms
+./src/script.js 3.47 KiB [built] [code generated]
+webpack 5.98.0 compiled successfully in 756 ms
 
 $ ls dist
 favicon.ico

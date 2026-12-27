@@ -1,4 +1,4 @@
-const { calculate, calculateRate } = require('../script');
+const { calculate, calculateRate } = require('../src/script');
 
 describe('calculate', () => {
   it('calculates simple interest and the total using numeric inputs', () => {

@@ -1,10 +1,10 @@
 $ npx jasmine
 npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
-Randomized with seed 65842
+Randomized with seed 86126
 Started
 ..
 
 
 2 specs, 0 failures
 Finished in 0.011 seconds
-Randomized with seed 65842 (jasmine --random=true --seed=65842)
+Randomized with seed 86126 (jasmine --random=true --seed=86126)

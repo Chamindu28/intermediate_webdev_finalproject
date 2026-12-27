@@ -1,5 +1,5 @@
 {
-  "name": "interest-rate-calculator",
+  "name": "intermediate_webdev_finalproject",
   "version": "1.0.0",
   "private": true,
   "description": "A simple interest calculator with numeric validation, Jasmine tests and a Webpack production build.",
